@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "RUNN.IO",
+    "slug": "RUNN.IO",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "expo.web.output": "static",
+    "EAS_NO_VCS": "1",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "config": {
+        "googleMapsApiKey": "AIzaSyAzXGnOfozFSFrrKjtJDh5sbB8WCAr17eg"
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAzXGnOfozFSFrrKjtJDh5sbB8WCAr17eg"
+        }
+      },
+      "package": "com.ragecatalyst.RUNN.IO"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
